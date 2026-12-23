@@ -1,16 +1,17 @@
+# C# / .NET
 **/bin/
 **/obj/
-.vs/
+**/.vs/
+
+# JavaFX / Maven
+**/target/
+
+# IDE
+.idea/
+.vscode/
 *.user
 *.suo
 
-**/target/
-**/build/
-**/out/
-
-.idea/
-.vscode/
-*.iml
-
+# Windows
 Thumbs.db
 desktop.ini
