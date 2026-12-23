@@ -3,9 +3,6 @@
 **/obj/
 **/.vs/
 
-# JavaFX / Maven
-**/target/
-
 # IDE
 .idea/
 .vscode/
