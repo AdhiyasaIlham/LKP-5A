@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+**/target/
+**/build/
+**/out/
+
+.idea/
+.vscode/
+*.iml
+
+Thumbs.db
+desktop.ini
